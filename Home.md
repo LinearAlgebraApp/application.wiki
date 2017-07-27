@@ -1,1 +1,2 @@
-Welcome to the application wiki!
+# 개발 기본 계획
+
